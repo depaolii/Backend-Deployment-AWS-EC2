@@ -47,24 +47,6 @@ Backend-Deployment-AWS-EC2/
 └── README.md               # Documentação do projeto
 ```
 
-### Estrutura da Aplicação Implantada na EC2
-
-Dentro da instância EC2, a aplicação possui a seguinte estrutura:
-
-```
-Totem_Flexmedia/
-├── app.py                  # Aplicação principal Flask (rotas e lógica)
-├── voice_api.py            # API de voz (reconhecimento de voz)
-├── requirements.txt        # Dependências Python do projeto
-├── install_totem.sh        # Script de instalação automatizada
-├── .env                    # Variáveis de ambiente (não versionado)
-├── .env.example            # Modelo de variáveis de ambiente
-├── static/                 # Arquivos estáticos (CSS, imagens, JS)
-├── templates/              # Templates HTML renderizados pelo Flask (Jinja2)
-├── data/                   # Dados da aplicação
-└── venv/                   # Ambiente virtual Python
-```
-
 ---
 
 ## Tecnologias Utilizadas
@@ -147,8 +129,6 @@ A aplicação estará disponível publicamente em:
 http://<IP-PUBLICO-DA-EC2>:5000/totem
 ```
 
-> **Nota:** Para manter a aplicação ativa após encerrar a sessão SSH, utilize `nohup python app.py &` ou configure um serviço `systemd`.
-
 ---
 
 ## Evidências do Deploy
@@ -171,15 +151,7 @@ Acesso à interface web do **Neural Crew Zoo Totem** via browser, através do en
 
 ## Sobre a Aplicação Implantada
 
-O **Neural Crew Zoo Totem** é um sistema de informações interativo para zoológico, desenvolvido com Flask. A interface apresenta um menu com as seguintes seções:
-
-| Seção | Descrição |
-|---|---|
-| **Animais** | Conheça as espécies do zoológico |
-| **Mapa** | Encontre atrações e localizações |
-| **Programação** | Horários e eventos do dia |
-| **Sobre** | Informações sobre o projeto |
-| **Conversar** | Interação por voz com a aplicação |
+O **Neural Crew Zoo Totem** é um sistema de informações interativo para zoológico, desenvolvido com Flask.
 
 ---
 
@@ -197,4 +169,4 @@ O deploy demonstra na prática o uso de **IaaS com AWS EC2**, aplicando conhecim
 
 ---
 
-*Trabalho desenvolvido para a disciplina de infraestrutura em nuvem / backend. Neural Crew — 2026.*
+*Trabalho desenvolvido para a disciplina de Plataformas, Serviços Cognitivos e Cloud Computing.*
